@@ -156,6 +156,33 @@
   <div class="table-wrap"><table><caption>π<sub>0.5</sub> real-robot results · 50 trials per task and training configuration</caption><thead><tr><th scope="col">Metric</th><th scope="col">Sim only</th><th scope="col">Real only</th><th scope="col">Real + Sim</th></tr></thead><tbody><tr><th scope="row">Balance-door opening · operation completion</th><td>68%</td><td>78%</td><td>82%</td></tr><tr><th scope="row">Pipette grasping · operation completion</th><td>60%</td><td>74%</td><td>82%</td></tr><tr><th scope="row">Stirrer setup · operation completion</th><td>38%</td><td>44%</td><td>80%</td></tr><tr><th scope="row">Stirrer setup · precision pass rate</th><td>0%</td><td>8%</td><td>16%</td></tr></tbody></table></div></div>
 </section>
 <section id="study" class="section wrap study"><p class="kicker">THE STUDY</p><h2>Labimus</h2><p class="study-title">A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratories</p><p>The benchmark and code are planned for public release upon acceptance.</p>
+  <div class="citation">
+    <h3>Citation</h3>
+    <p><a href="https://arxiv.org/abs/2606.31037v3">arXiv:2606.31037v3</a></p>
+    <button type="button" class="button secondary" id="copy-bibtex">Copy BibTeX</button>
+    <textarea id="bibtex" aria-label="BibTeX citation" rows="10" cols="72" readonly hidden>@article{labimus2026,
+  title={Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratories},
+  author={Wu, Yuhan and Xia, Yan and Jin, Zhao and Li, Tao and Zhang, Yuheng and Zhao, Zhen and Ren, Pei and Jian, Rui and Cai, Huirong and Nie, Yanyu and Hu, Enwen and Wang, Haowen and Zhang, Wuyang and Li, Xiaobo and Zhang, Yanyong and Tang, Jian and Che, Zhengping},
+  journal={arXiv preprint arXiv:2606.31037v3},
+  url={https://arxiv.org/abs/2606.31037v3},
+  year={2026}
+}</textarea>
+  </div>
+  <script>
+    document.getElementById("copy-bibtex").addEventListener("click", async (event) => {
+      const button = event.currentTarget;
+      const citation = document.getElementById("bibtex");
+      try {
+        await navigator.clipboard.writeText(citation.value);
+        button.textContent = "Copied!";
+        setTimeout(() => { button.textContent = "Copy BibTeX"; }, 1500);
+      } catch {
+        citation.hidden = false;
+        citation.focus();
+        citation.select();
+      }
+    });
+  </script>
   <div class="acknowledgements">
     <h3>Acknowledgements</h3>
     <p>We thank <a href="https://www.extwin.com/">Extwin</a> for providing digital twin services for Labimus.</p>
